@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "mode": "preserve",
+  "protected": {
+    "LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+    "AUTHORS.md": "660c7440c4460af7c9e51ffa6e6e3ae974d5e40e5d0c985b1785152499b4ae21",
+    "doc/misc/AUTHORS.rst": "67ca6359d778c3a4e435257fc84f6ae119c228a43a7b9d6743ecfae01b526611",
+    "requirements/env_climada.yml": "8b3e90b3b1fdef88e1ca0ad96591252a1c474009d1bed02fa067b215f47d671f",
+    "pyproject.toml": "02c80b623468e15bb9d3928ae0477b61bed86503536745ef78078f65ac490cfb"
+  }
+}
